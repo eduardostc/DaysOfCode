@@ -1,0 +1,1 @@
+<!-- Alteração para a dinâmica de Gitflow da Aponti -->
